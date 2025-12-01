@@ -1,5 +1,21 @@
-<html>
-  <body>
-    <h1>Default page</h1>
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Homework25</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+<h1>Homework 25</h1>
+<div class="container">
+  <h2>Библиотека</h2>
+  <form action="/load-book" method="post" enctype="multipart/form-data" class="form">
+    <input type="file" name="file"/>
+    <input type="submit" name="upload" value="Загрузить книгу на сервер"/>
+  </form>
+  <form action="/book" method="get">
+    <input type="submit" value="Скачать книги"/>
+  </form>
+</div>
+</body>
 </html>
