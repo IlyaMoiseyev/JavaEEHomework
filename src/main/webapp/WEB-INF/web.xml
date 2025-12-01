@@ -4,4 +4,13 @@
 
 <web-app>
   <display-name>Archetype Created Web Application</display-name>
+  <servlet>
+    <servlet-name>minskTime</servlet-name>
+    <servlet-class>com.moiseyev.homework24.servlet.MinskTimeServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+    <servlet-name>minskTime</servlet-name>
+    <url-pattern>/minsk</url-pattern>
+  </servlet-mapping>
 </web-app>
