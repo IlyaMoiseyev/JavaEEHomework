@@ -1,0 +1,55 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* лёгкий сдвиг вниз */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    background-image: url("../../style/img/thor.jpg");
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    overflow: hidden;
+    position: relative;
+}
+
+.hero-name {
+    position: absolute;
+    top: 40px;
+    left: 65px;
+    font-size: 12vw;
+    color: white;
+
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 0.5s;
+}
+
+.hero-description {
+    font-size: 2vw;
+    color: white;
+    max-width: 40vw;
+    max-height: 60vh;
+}
+
+.hero-description-container {
+    position: absolute;
+    bottom: 60px;
+    right: 80px;
+    text-align: right;
+    opacity: 0;
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 2s;
+}
