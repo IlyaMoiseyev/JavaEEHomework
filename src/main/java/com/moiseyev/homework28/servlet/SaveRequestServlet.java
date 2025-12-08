@@ -31,9 +31,9 @@ public class SaveRequestServlet extends HttpServlet {
 
     if (!applicantName.isBlank() && !descriptionOfRequest.isBlank()) {
       requestRepository.addRequestIntoRequestRepository(applicantName, applicationData);
-      getServletContext().setAttribute("applicantName", applicantName);
-      getServletContext().setAttribute("descriptionOfRequest", descriptionOfRequest);
-      getServletContext().setAttribute("requestDate", requestDate);
+      req.setAttribute("applicantName", applicantName);
+      req.setAttribute("descriptionOfRequest", descriptionOfRequest);
+      req.setAttribute("requestDate", requestDate);
       getServletContext().setAttribute("requestList", requestRepository.getRequestList());
       getServletContext().getRequestDispatcher("/WEB-INF/pages/successful-operation.jsp").forward(req, resp);
     } else {
