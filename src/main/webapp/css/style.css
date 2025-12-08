@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+}
+
+h1 {
+    margin-top: 2%;
+    margin-bottom: 5%;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+.container {
+    width: 80vw;
+    text-align: -webkit-center;
+    overflow-y: auto;
+    margin-bottom: 2%
+}
+
+.request-form {
+    max-width: 500px;
+    padding: 20px;
+    padding-bottom: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: #f5f5f5;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin-bottom: 25px;
+}
+
+.row-title {
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#applicant-name {
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+}
+
+#request-text {
+    resize: none;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+}
+
+.send-button, .btn {
+    text-decoration: none;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.send-button:hover, .btn:hover {
+    background-color: #45a049;
+}
+
+.request-list, .container-success {
+    padding: 20px 20px 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    background-color: #f5f5f5;
+}
+
+.accordion {
+    margin-bottom: 20px;
+}
+
+.accordion-body {
+    text-align: left;
+}
